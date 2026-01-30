@@ -1,0 +1,84 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import "../styles/global.css";
+const { title } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <style>
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-AirItalic.ttf") format("truetype");
+        font-weight: 200;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-Light.ttf") format("truetype");
+        font-weight: 300;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-LightItalic.ttf") format("truetype");
+        font-weight: 300;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-Medium.ttf") format("truetype");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-MediumItalic.ttf") format("truetype");
+        font-weight: 500;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-Bold.ttf") format("truetype");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-BoldItalic.ttf") format("truetype");
+        font-weight: 700;
+        font-style: italic;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-Black.ttf") format("truetype");
+        font-weight: 900;
+        font-style: normal;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Aeonik;
+        src: url("/fonts/Aeonik/Aeonik-BlackItalic.ttf") format("truetype");
+        font-weight: 900;
+        font-style: italic;
+        font-display: swap;
+      }
+    </style>
+  </head>
+  <body class="relative">
+    <Header />
+    <slot />
+    <Footer />
+  </body>
+</html>

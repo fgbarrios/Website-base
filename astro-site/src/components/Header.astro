@@ -1,0 +1,240 @@
+---
+import Link from "./Link.astro";
+
+// BASE CONTENT, REPLACE AS  NEEDED
+---
+
+<header class="w-full bg-white md:bg-transparent absolute top-0 z-50">
+  <nav class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a href="/" class="flex items-center">
+          <!--<img
+            src="/logo.svg"
+            alt="NextgenID Logo"
+            class="h-8 w-auto"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <span
+            class="text-2xl font-bold text-[#1c1c1c] hidden items-center gap-1"
+          >
+            <span class="text-[#1468ea]">Next</span><span class="text-[#ff8c19]"
+              >gen</span
+            ><span class="text-[#1468ea]">ID</span>
+          </span> -->
+        </a>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex md:items-center md:space-x-8">
+        <a
+          href="#solutions"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center gap-1"
+        >
+          Solutions
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a
+          href="#industries"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center gap-1"
+        >
+          Industries
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a
+          href="#company"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center gap-1"
+        >
+          Company
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a
+          href="#resources"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center gap-1"
+        >
+          Resources
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="hidden md:flex md:items-center">
+        <Link href="#demo" text="Request a demo" />
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="mobile-menu-button"
+        class="md:hidden p-2 rounded-md text-[#1c1c1c] hover:text-[#1468ea] hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#1468ea]"
+        aria-label="Toggle menu"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2">
+      <div class="flex flex-col space-y-4">
+        <a
+          href="#solutions"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center justify-between"
+        >
+          Solutions
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a
+          href="#industries"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center justify-between"
+        >
+          Industries
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a
+          href="#company"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center justify-between"
+        >
+          Company
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a
+          href="#resources"
+          class="text-[#1c1c1c] font-medium text-sm hover:text-[#1468ea] transition-colors flex items-center justify-between"
+        >
+          Resources
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a
+          href="#demo"
+          class="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#ff8c19] text-[#1c1c1c] font-medium text-sm hover:bg-[#ffa851] transition-colors mt-2"
+          style="font-family: 'Aeonik', sans-serif;"
+        >
+          Request a <span class="lowercase">demo</span>
+          <svg
+            class="w-3 h-3 rotate-[-45deg]"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M9 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Mobile menu toggle
+  const mobileMenuButton = document.getElementById("mobile-menu-button");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  if (mobileMenuButton && mobileMenu) {
+    mobileMenuButton.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  }
+</script>
